@@ -15,6 +15,7 @@ Visualization: Power BI Desktop
 Environment: Docker / Google Colab
 
 🚀 Data Pipeline Workflow
+
 1. Data Preprocessing (Python)
 
 Cleaned and transformed the customer_shopping_behavior.csv dataset.
@@ -22,11 +23,13 @@ Cleaned and transformed the customer_shopping_behavior.csv dataset.
 Handled missing values and optimized data types for SQL compatibility.
 
 Established a secure connection to a cloud PostgreSQL instance using SQLAlchemy and Psycopg2.
+
 2. Cloud Database Management (Neon)
 
 Migrated the local dataframe to a Neon Cloud Database, bypassing local network restrictions and ensuring high availability.
 
 Configured SSL-encrypted connections for secure data transit.
+
 3. SQL Analysis
 
 Executed business-critical queries directly in the cloud environment to answer key questions:
@@ -38,6 +41,7 @@ Customer Segmentation: Categorizing users as 'New', 'Returning', or 'Loyal' base
 Performance Metrics: Identifying top-performing products and average review ratings.
 
 Shipping Impact: Analyzing how different shipping methods (Express vs. Standard) correlate with purchase amounts.
+
 4. Business Intelligence (Power BI)
  
 Connected Power BI to the Neon Cloud PostgreSQL server.
