@@ -8,7 +8,7 @@ Language: Python 3.12 (Pandas, SQLAlchemy)
 
 Database: PostgreSQL (Cloud-hosted via Neon.tech)
 
-Analysis: SQL (Complex queries, CTEs, Window Functions)
+Analysis: SQL (Top 3 products, Average Sales, etc.)
 
 Visualization: Power BI Desktop
 
