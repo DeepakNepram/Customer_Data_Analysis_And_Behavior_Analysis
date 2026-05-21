@@ -54,6 +54,13 @@ Demographic insights.
 
 Product performance rankings.
 
+## How to Refresh with New Data
+
+1. Add records in Neon DataBase Table "customer_Data".
+2. Open "Customer_Behavior.pbix" in Power BI Desktop.
+3. Click **Refresh** – all visuals and metrics will update using the new data.
+Optional: run the queries in "Business_Queestions.sql" to generate tabular reports or validate metrics.
+
 📈 Key Insights
 
 Segment Performance: Identified which customer segment (Loyal vs. New) contributes most to the bottom line.
